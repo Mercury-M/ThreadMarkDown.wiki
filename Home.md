@@ -7,7 +7,7 @@
 	## 保证线程可见性
 	## 禁止指令重排(单例模式中new 对象）
 
-# 3. cas
+# 3. cas(compareAndSwap)
 
 # 4.Lock:ReentrantLock(可重入锁）
 	## trylock 
