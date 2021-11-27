@@ -2,6 +2,8 @@
 	## synchronied(this)(T.class) 不能锁 String Integer Long
 	## 锁升级：偏向锁 自旋锁 重量级锁
 	## 优化：粗化，细化
+        新建一个类有堆内存里有4块信息：1.markwork(锁信息，gc信息，hashcode)8字节 2.T.class指向 3.内容 4. 
+
 
 # 2.volatile:
 	## 保证线程可见性
