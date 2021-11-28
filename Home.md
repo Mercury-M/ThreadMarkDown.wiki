@@ -30,4 +30,8 @@
 	## exchange()阻塞，将数据存入共享空间
 
 # 乐观锁(CAS)，悲观锁（synchronized），自旋锁（CAS，synchronized锁升级），读写锁（ReadWriteLock），排他锁，共享锁，分段锁（LongAddr?，?hashmap)
-	
+
+# JVM调优
+        ## 101偏向锁  001锁  00轻量级锁 10重量级锁
+        默认情况 偏向锁有个延时，默认为4秒
+        -xx:BiasedLockingstartupDelay=0
